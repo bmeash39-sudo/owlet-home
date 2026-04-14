@@ -1,0 +1,10 @@
+{
+  "name": "owlet-home",
+  "version": "1.0.0",
+  "description": "Owlet's home",
+  "main": "index.js",
+  "scripts": {
+    "start": "openclaw gateway start"
+  },
+  "dependencies": {}
+}
